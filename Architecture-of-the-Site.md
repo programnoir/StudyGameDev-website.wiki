@@ -18,6 +18,8 @@ The site itself is organized into a main content wrapper and its default "home p
 
 ### About Sections
 
-In the site, chapters contain a button that, when triggered, toggles the display of a section tag. This tag is a wrapper for the resource modules contained within. In the scripts, the term "chapter" and "section" is being used almost interchangeably, due to confusion caused from amateurish coding practices and taking long breaks after working too hard on the site for too long.
+In the site, chapters contain a button that, when triggered, toggles the display of a section tag. This tag is a wrapper for the resource modules contained within. To clarify, each chapter of a site gets only one section within it. To display multiple groups of resources under a topic, you need multiple chapters, each with its own unique single section wrapper.
+
+In the scripts, the term "chapter" and "section" is being used almost interchangeably, due to confusion caused from amateurish coding practices and taking long breaks after working too hard on the site for too long.
 
 Chapters should only refer to the div elements which contain the chapter class. They generally do not contain ID names of any sort nor have any identifying names behind them. Sections should refer to the ID name of the section wrapper tag that is contained within a chapter tag. Variables and database field names should reflect this.
