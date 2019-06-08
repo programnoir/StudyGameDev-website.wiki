@@ -4,6 +4,7 @@ It's very straightforward to use StudyGameDev. You only need to click a topic (e
 
 * Tab and Shift+tab are useful for navigating the website.
 * The site allows you to quickly access the menu when you are not using the search bar, by pressing `Ctrl+z` or `Ctrl+/`. The site will bookmark your last location and return to it when not using the page.
+* The site also lets you quickly access the search bar by using `Ctrl+x` or `Ctrl+.` while navigating the topics. It too bookmarks your last location.
 
 ## Accessibility features
 
